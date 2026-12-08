@@ -5,6 +5,12 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [v2.1.1] - 2026-12-08
+### :bug: Bug Fixes
+- [`6063e71`](https://github.com/terraform-az-modules/terraform-azurerm-log-analytics/commit/6063e71df2408d6804e8b1e86c8e146bcd4f8eb0) - raise azurerm floor to 5.0.0 and make basic example a real call *(PR [#31](https://github.com/terraform-az-modules/terraform-azurerm-log-analytics/pull/31) by [@tf-bot](https://github.com/tf-bot))*
+  - :arrow_lower_right: *fixes issue [#30](https://github.com/terraform-az-modules/terraform-azurerm-log-analytics/issues/30) opened by [@tf-bot](https://github.com/tf-bot)*
+
+
 ## [v2.1.0] - 2026-08-25
 ### :bug: Bug Fixes
 - [`f4b9b6a`](https://github.com/terraform-az-modules/terraform-azurerm-log-analytics/commit/f4b9b6a5016e9244695c9ffcc2d5d8fe87ff7c17) - updated variables type and support version 5.0 *(commit by [@karan-cd](https://github.com/karan-cd))*
@@ -39,3 +45,4 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Bump required_version to >= 1.10.0
 [v2.0.0]: https://github.com/terraform-az-modules/terraform-azurerm-log-analytics/compare/v1.0.3...v2.0.0
 [v2.1.0]: https://github.com/terraform-az-modules/terraform-azurerm-log-analytics/compare/v2.0.0...v2.1.0
+[v2.1.1]: https://github.com/terraform-az-modules/terraform-azurerm-log-analytics/compare/v2.1.0...v2.1.1
