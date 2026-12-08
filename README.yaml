@@ -29,7 +29,7 @@ prerequisites:
 providers:
   - name: azurerm
     url: https://registry.terraform.io/providers/hashicorp/azurerm/latest
-    version: ">= 4.0"
+    version: ">= 5.0.0"
 
 description: |-
   Terraform module to create and manage Log Analytics on Azure.
@@ -38,7 +38,12 @@ usage: |-
   ### Example
 
   ```hcl
-  module "log-analytics" {
-    source = "../../"
+  module "log_analytics" {
+    source              = "terraform-az-modules/log-analytics/azurerm"
+    version             = "2.1.0"
+    name                = "core"
+    environment         = "dev"
+    location            = "centralus"
+    resource_group_name = "rg-core-dev-centralus"
   }
   ```
